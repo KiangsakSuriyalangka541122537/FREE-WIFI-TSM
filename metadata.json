@@ -1,0 +1,6 @@
+{
+  "name": "FREE WIFI Portal",
+  "description": "ระบบลงทะเบียนใช้งานเครือข่ายอินเทอร์เน็ตไร้สาย FREE WIFI โรงพยาบาลสมเด็จพระเจ้าตากสินมหาราช คลีน ทันสมัย ใช้ฟอนต์ Niramit และดีไซน์ Glassmorphism เกรดพรีเมี่ยม",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
